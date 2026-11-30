@@ -1,6 +1,174 @@
 {
-  "updated_at": "2026-11-30T12:58:43.799449+09:00",
+  "updated_at": "2026-12-01T00:11:04.933149+09:00",
   "articles": [
+    {
+      "title": "三菱自動車、「パジェロ」開発秘話や歴代モデルの進化を紹介する「Mitsubishi Motors Stories」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160499.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "カーセンサー、あのちゃんが冬の雰囲気を助手席で再現する新CM解禁 音楽はGLAYの「Winter, again」を起用",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160464.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レイズ、伝説のカラーを融合したTE37誕生30周年記念モデル「TE37 SAGA S-plus 30th Anniversary MAG Blue」[Sponsored]",
+      "url": "https://car.watch.impress.co.jp/docs/topic/special/2158467.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "510ブルーバードで羽ばたけ青春　残された思い出を守りぬけ　若人の学びはどう生きるのか(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/e1b3ea515bba150a5434b08559fedb7795c04a77?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T23:51:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レクサス新型NXの顔が激変！ ディーラー装着できる専用エアロ「Fスポーツパーツ」がカッコよし！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/3e54fdbd132ac0f554db88b57baaf2bd5ba9bfbe?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T22:31:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "お買い得なオークション結果だった、世界初の量産4輪駆動車「ジェンソンFF」？！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/1a70a21d573266d6f03b0095675a2aa2f47b14ba?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T21:01:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "あえて昔の顔を選ぶのもアリ!!　2019年以前の中古デリカD:5に根強い魅力がある理由(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/464e05c55074aa7ecdd13d86c0345dbbcd327c2e?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T21:01:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スーパーセレクト4WD+S-AWCでグイグイ走る!!　新型三菱 パジェロのオフロード性能を砂丘で試した!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/ddebd41d3f241add753af001dbbc82e057b3b33b?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T21:01:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "狂騰する中古車市場の異変はホンダの“スポーティ”モデルにまで波及？！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/3aee3ec755d4d248bcc948529cbc9ab89489dca3?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T20:55:57+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ランクルはどれを選べばいい!? 新型FJから最高級300、伝統の70まで！ トヨタの本格四駆3選(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/bc2adf9ac2d9b04d62621f5e16be20e1bc26363d?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T20:00:56+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ハイビームなのに眩しくない!? レクサスESの「高精細ADB」は1万6000個の光を自在に操るスゴイ技術だった！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/2d7260d7b053379a0af26d7278005d04b2f67ccd?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T19:05:54+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スズキが電動台車「ミトラ」を発表　パートナー企業とロボットの社会実装を推進(webCG)",
+      "url": "https://news.yahoo.co.jp/articles/ce299837e3e624214f36cca93113612ab13dfc03?source=rss",
+      "source": "webCG",
+      "published_at": "2026-11-30T18:52:15+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スズキ、電動車いすの技術を「ロボットの足」に 多目的電動台車「MITRA」を事業化2027年2月出荷開始へ",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160542.html",
+      "source": "Car Watch",
+      "published_at": "2026-11-30T18:13:10+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【5代目は2028年登場か】次期型「フィット」で確実視されるデザインの“大幅イメチェン”や、価格上昇が不可避な理由とは？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/8477f9b5ea63cd6db37a8b93197f3a17923b41d0?source=rss",
+      "source": "carview!",
+      "published_at": "2026-11-30T18:06:47+09:00",
+      "category": "news"
+    },
+    {
+      "title": "今や貴重な5速MT!!　ZC31S型スイフトスポーツはマニュアル運転を覚える最高の教科書か？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/2ca1af8a9d17f14e431c78de7855fd0b971667dd?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T18:00:54+09:00",
+      "category": "news"
+    },
+    {
+      "title": "次期レヴォーグにハイブリッドも2.4Lターボも欲しい!! レイバックに期待する次の進化(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/c9f6d1a7b6354722ee11657075c7a80eee50c0df?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T17:30:54+09:00",
+      "category": "news"
+    },
+    {
+      "title": "GAZOO Racingラリーチャレンジ、2027年のスケジュール発表 初の単独開催として「いわて雫石」や東京「多摩」が加わる",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160557.html",
+      "source": "Car Watch",
+      "published_at": "2026-11-30T17:04:35+09:00",
+      "category": "news"
+    },
+    {
+      "title": "最後のEJ20を手に入れろ!!　中古WRX STIはなぜ今も選ぶ価値があるのか(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/9957947a6c4c20960db8f2a964e85781ed0c0d64?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T17:00:53+09:00",
+      "category": "news"
+    },
+    {
+      "title": "シャコタンにしたらクルマが「前を見失う」!?　整備を学ぶ学生が自動運転を研究する学生にガチ質問!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/2c4342ac3359f9bda8b8531f1c7a7cab9bf3573d?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T16:30:52+09:00",
+      "category": "news"
+    },
+    {
+      "title": "民主党大勝の米中間選挙、日本の自動車メーカーへの影響を解説…「BEV政策」のゆくえも焦点に。製品づくりで大事なこと(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/89046225df7343eec711ab25d5345e89cb2b6f5c?source=rss",
+      "source": "carview!",
+      "published_at": "2026-11-30T16:00:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "撥水シートで上質感アップ!!　ルーミーの「アナザースタイルパッケージ」は選ぶ価値あり？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/1f9a45ef654a46f32d14facd0c426c82a6948eba?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T15:00:52+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スズキ、多目的電動台車「MITRA（ミトラ）」を新事業として展開開始 2030年度の年間売上収益50億円を目指す",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160467.html",
+      "source": "Car Watch",
+      "published_at": "2026-11-30T14:06:11+09:00",
+      "category": "news"
+    },
+    {
+      "title": "野尻智紀が魅せるベテランの意地!!　初王者・太田格之進に期待したい世界で戦うための「これから」(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/5f49dd1c2a8c6c3eec9448d752327d250c6227da?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-11-30T13:05:50+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日野自動車、世界一過酷と称される「ダカールラリー」36回連続完走を目指し壮行会実施",
+      "url": "https://car.watch.impress.co.jp/docs/news/2160302.html",
+      "source": "Car Watch",
+      "published_at": "2026-11-30T13:01:26+09:00",
+      "category": "news"
+    },
     {
       "title": "節約のつもりが大事故に!? セルフのタイヤ交換で気をつけたい「注意点」と「法的リスク」(carview！)",
       "url": "https://news.yahoo.co.jp/articles/765c2b2774856e4c6a3d1aed9b8913134dddebc4?source=rss",
@@ -140,6 +308,13 @@
       "source": "Car Watch",
       "published_at": "2026-11-30T00:00:00+09:00",
       "category": "news"
+    },
+    {
+      "title": "スズキ、多目的電動台車「MITRA」事業を開始",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1130/",
+      "source": "スズキ",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "category": "press_release"
     },
     {
       "title": "「X TAKEOVER JAPAN 2026」開催!! テスラオーナー約2000人がパシフィコ横浜に集結(ベストカーWeb)",
@@ -9071,69 +9246,6 @@
       "url": "https://toyokeizai.net/articles/-/962469",
       "source": "東洋経済オンライン",
       "published_at": "2026-11-01T05:30:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "1万7600円で室内高が105mmアップ!!　エブリイワゴンはハイルーフを選ぶべきか？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/e53ecf00ffc0286332de8d6c8c307894bd4b9502?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-10-31T22:30:55+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキ、6種類目のインドベジタリアンレトルトカレー「ココナッツ野菜」を発売　パッケージに「GSX-8T」採用(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/84d5d6ac04b07bc030abd1c36be1536f2b4f9bc7?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-10-31T19:12:34+09:00",
-      "category": "news"
-    },
-    {
-      "title": "えぇっ……パジェロミニならまだ20万円台から狙えるの!?　2代目はいま狙いやすいお手頃な軽クロカンだ!!(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/4fc4b703d2d74728d38e1c0b121eaec22b60a29c?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-10-31T19:05:57+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ドライブ中に“ゲリラ豪雨”や“雷”に遭遇したら？「車内避難」が安全な理由と注意すべきポイント(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/f097e2b9c08ebb3014956731da9dc812a6e7804a?source=rss",
-      "source": "carview!",
-      "published_at": "2026-10-31T19:00:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "少しでも安く！「中古車購入のベストタイミング」はわかる？ 株の投資手法「テクニカル」と「ファンダメンタルズ」を当てはめてみると…(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/f783745a94e22fe317304716f0fc218521585c0b?source=rss",
-      "source": "carview!",
-      "published_at": "2026-10-31T18:03:23+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【スバルからボクサーが消える？】欧州で2028年からBEV専業化へ！ 次の切り札は「STI」の高性能EVか(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/490198156b387cf7c0b50d872b57e54c638985e2?source=rss",
-      "source": "carview!",
-      "published_at": "2026-10-31T17:00:22+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ヤマハが開発した「電動お散歩カー」が画期的!! 保育士の負担を大幅軽減へ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/a4f1dfcf4e2fdf803d14c75c326f24753a06ee13?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-10-31T16:05:58+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【新型「スカイライン」にV6ハイブリッド？】日産が新技術を計画！ V6ターボ＋MTと電動化は両立するのか(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/81620f0894591189ef69c2736275acf3dbb86fcb?source=rss",
-      "source": "carview!",
-      "published_at": "2026-10-31T16:00:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産の自動運転がスゴい!! 新型リーフのロボタクシーが東京を走る日(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/afb892baa0cd34b939300528b2c507ba5b19a959?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-10-31T15:00:57+09:00",
       "category": "news"
     }
   ]
