@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-12-06T12:43:01.136464+09:00",
+  "updated_at": "2026-12-06T21:56:10.521639+09:00",
   "articles": [
+    {
+      "title": "近藤真彦さんマル秘トーク炸裂!!　学生と振り返る　GT王座戴冠と愛車「マッチのマーチ」の舞台裏とは(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/1ecf3e138d990beb534c09def1d034e4eb9c754e?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-06T20:10:45+09:00",
+      "category": "news"
+    },
+    {
+      "title": "こんな旧車オーナーは嫌われる!? 整備士が語る困った依頼とは！ 愛車を守る「主治医」の重要性(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/af440e9bf823fc881f9a5923ca480c79cf28707e?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-06T19:05:45+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日産エスピノーサCEO、新型「スカイライン」について「笑顔になれる、本当に楽しいクルマ」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162306.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-06T18:12:43+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【売れなかった車名をなぜ？】ホンダが新型「アヴァンシア」で挑む大刷新。新Hマークと「ホンダハイブリッド」で流れは変わるか(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/244388fcfae1af7fe5f90ac9ae21a659f3ac2cd4?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-06T18:00:29+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【次期「スカイライン」と正式に認めた！】富士に登場した謎の擬装車…日産CEOへの取材で正体が判明(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/db54312a7978a1a30e6f8ed692ddb4b76243d412?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-06T17:47:41+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【次期「スカイライン」の実車を初公開！】日産が富士で披露した擬装プロトタイプ…気になる外観を写真でチェック(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/2a7d16b4e8ff78d4663704798196050bc93a4266?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-06T17:42:33+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【速報】あの丸目4灯はもしかして次のスカイライン!?　雨の富士に謎のセダンがサプライズ登場!! 運転席から降りてきたエスピーノサCEOもベタ惚れ!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/84cb824ac41cb95857f89e4b16e761e9eedcf93e?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-06T17:15:45+09:00",
+      "category": "news"
+    },
+    {
+      "title": "SUBARU　ファンイベント 「SUBARU FAN MEETING 2026」を開催",
+      "url": "https://www.subaru.co.jp/news/2026_12_06_152408/",
+      "source": "SUBARU",
+      "published_at": "2026-12-06T17:00:01+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "SUBARU　2027年モータースポーツ活動計画について",
+      "url": "https://www.subaru.co.jp/news/2026_12_06_162109/",
+      "source": "SUBARU",
+      "published_at": "2026-12-06T17:00:00+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "復活のカギは原点回帰!?　VWが仕込む低価格EVと次世代戦略に期待！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/bd04e625bbc746a2f07f0e1d8f51c24c5d6836b0?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-06T16:05:46+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レクサス新型「NX」は700万円から！最大101万円アップの衝撃…先行商談は既存オーナー優先、納期1年以上も？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/8addb80dd6fccaa48d21770cad4bcb0cbe27c503?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-06T16:00:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【速報】日産「次期スカイライン」か!? 謎の擬装車両が富士スピードウェイに登場！ CEO自らステアリングを握る(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/4b641f48ac108ca855b736ffdd8448b06e820885?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-06T15:46:12+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日産、エスピノーサCEOが擬装した新モデル初披露 「ニスモフェスティバル2026」に登場",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162274.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-06T15:32:57+09:00",
+      "category": "news"
+    },
+    {
+      "title": "見た目はレトロでも走りは最新!! BMW製直6ターボ搭載！ 英国モーガン史上最強の新型スポーツカー(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/50bbe8953d8571026b1afb5b7d306ffb2876c499?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-06T15:00:46+09:00",
+      "category": "news"
+    },
     {
       "title": "【0-100km/h加速は約1.8秒！】日産が新世代フォーミュラE「GEN4」の新カラー公開…最大815馬力、2027年最終戦は東京(carview！)",
       "url": "https://news.yahoo.co.jp/articles/69e2534277e9a0d6a7b672d08445a5bf6866fe73?source=rss",
@@ -9078,188 +9176,6 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2154535.html",
       "source": "Car Watch",
       "published_at": "2026-11-06T22:00:31+09:00",
-      "category": "news"
-    },
-    {
-      "title": "三菱自動車、2026年度第2四半期決算は為替影響などによって増収・増益 営業利益77.6％増の306億円で当期純損失は30億円まで圧縮",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154509.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-06T21:03:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "『ピンポーン…つぎ停まります！』降車ボタンも再現した都営バスの卓上ラジコンのデキが神級！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/fa799bfd0ae68c0d5e9bd9d4deaabc65f9f41c1b?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T20:01:04+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ベランダのタイヤを雨と紫外線から守れ！ 4本まるごと入る3層構造のタイヤカバーが便利すぎ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/04aa8be4e7e50991d5490e4289c700df4c654a53?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T19:06:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【ヒット確実】メルセデス「ベイビーGクラス」2028年までに発売へ。BEVに加えて1.5Lターボ＋マイルドハイブリッド設定説が有力視されるリアルな理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/1214e80fe1c197f3910c21de241db14ad8bec7cb?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-06T19:03:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "バス会社91社が東京ビッグサイトに集結!!　バス運転手専門の就職イベント「どらなびEXPO2026秋」が11/14東京・11/21福岡で開催(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/5807b9001e13e65e4249a3d5da1be94d425c3eb3?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T19:01:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "三菱自動車の2026年4～9月期決算、ASEANや豪州の販売厳しく通期見通しを下方修正(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/2735223f079e35c7910ed147b64a93475927a33e?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-06T18:43:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "カローラもヤリスもヤリスクロスも同じプラットフォームに!?　トヨタがBEVからエンジン車まで対応する新戦略を発表！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/433affdce0039ab3e4c808718629f6d06ce3f5c1?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T18:31:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダ公式SNSで「アヴァンシア」復活予告を表明!!「COMING SOON」っていつ!?？ アヴァンシアって「あの」アヴァンシア？？？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/2ca933cbd83aa2dd4d2c05484922ed6aff437801?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T18:21:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【タイプRの心臓を移植！】ホンダ「プレリュード」が2.0Lターボ＋6速MTのサーキット仕様に！ HRCが特別なカスタムモデルを公開(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/9e3af9756751380177a3194f9482a340e211f21c?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-06T18:05:52+09:00",
-      "category": "news"
-    },
-    {
-      "title": "初代セフィーロはなんで大ウケしたの!?　日産が若者向けに作った本気セダンが時代を先取りしすぎ!!(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/6d28a8fdf54764c8622c6a02b0b5410d28332af1?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T18:01:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "新車より高い中古車ってどういうこと!?　FL5型シビック タイプRの中古価格が下がらないワケ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/ceb5f26e27e85239ecd66594c72103c484dc285a?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T18:01:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トヨタが米国生産のピックアップトラック「タンドラ」を一部改良　最新モデルを日本にも導入(webCG)",
-      "url": "https://news.yahoo.co.jp/articles/5effc71adb0c82972f1699a24351ebbcdf654bbb?source=rss",
-      "source": "webCG",
-      "published_at": "2026-11-06T18:00:57+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「MINIカントリーマンD」に“大人のプレミアムな世界観”を表現した限定車が登場(webCG)",
-      "url": "https://news.yahoo.co.jp/articles/b9eb8903389b4db2f4f0a0f487b5788b006234c9?source=rss",
-      "source": "webCG",
-      "published_at": "2026-11-06T18:00:44+09:00",
-      "category": "news"
-    },
-    {
-      "title": "いすゞの2026年4～9月期決算、3年ぶりに増益　通期見通しは据え置きも中東影響は拡大(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/d1190fedeb9ce976b5a2a2cdbfd76c243343478b?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-06T17:37:51+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【大胆予想CG】レクサス「UX」後継モデル計画のリアル度。「BEV専用モデルで登場」説が浮上する理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/311bf1f2758f2e1e815e7573ced06dbd405a2258?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-06T17:30:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダ、六本木ヒルズでモータースポーツファン感謝イベント「Honda Racing Season Finale 2026」開催",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154404.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-06T17:18:31+09:00",
-      "category": "news"
-    },
-    {
-      "title": "カーメイト、超撥水サイドミラーフィルム「ゼロワイパー フィルムタイプ車種専用」に「RAV4」「レクサスNX/RX」「JPN TAXI」用を追加",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154393.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-06T17:15:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "なんとカーボンで5万円から！ 3K素材を使ったナップス初のカーボンヘルメットが衝撃すぎ！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/825dfff0ea075eacbb7371e84a614c0dd7953097?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T17:01:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【日産は“退屈なクルマ”を作らない】新デザイントップ就任でデザインはどう変わる？ 「R36 GT-R」なら丸目4灯を残す考えも(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/b18c07e03d6d6019e28bfc53d28b88697588e15b?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-06T17:00:44+09:00",
-      "category": "news"
-    },
-    {
-      "title": "[トヨタイムズ記事] 豊田章男“本部長”に聞く 新組織立ち上げの背景とは？",
-      "url": "https://toyotatimes.jp/newscast/217.html?padid=ag478_from_newsroom",
-      "source": "トヨタ自動車",
-      "published_at": "2026-11-06T17:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "【なぜ安さで勝負しないのか？】日産新型「キックス」が手頃な純ガソリン車を持たず強気の電動専用を貫く理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/103b27b4f0ee6ce138f4d3b47562e2edd4c5e77d?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-06T16:00:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ヤマハ発動機の2026年1～9月期決算、収益ともに過去最高　インドやASEANで二輪車好調(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/dd82f524b7324445ef5ebec28166cb4a74e14396?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-06T15:14:21+09:00",
-      "category": "news"
-    },
-    {
-      "title": "アプリのインストール不要！ スマホ映像を車載ナビに映す4K対応HDMIケーブルが手軽すぎ！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/32190d4871d4c1451380f4f01979b2f63f20a121?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-06T15:01:04+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トヨタ、「タンドラ」一部改良モデルを今冬日本導入へ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154332.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-06T13:52:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "米国で発表したタンドラを、今冬に日本導入予定",
-      "url": "https://global.toyota/jp/newsroom/toyota/44960600.html",
-      "source": "トヨタ自動車",
-      "published_at": "2026-11-06T13:30:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "ホンダ、新型「アヴァンシア」近日発売を予告 次世代ハイブリッドシステム「Honda Hybrid」搭載",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154299.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-06T12:58:57+09:00",
       "category": "news"
     }
   ]
