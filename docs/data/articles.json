@@ -1,6 +1,202 @@
 {
-  "updated_at": "2026-12-10T15:12:00.236796+09:00",
+  "updated_at": "2026-12-11T08:46:31.927350+09:00",
   "articles": [
+    {
+      "title": "中国第3の都市「広州」で行われたモーターショーのリアル…巨大モデルがひしめく会場で存在感が薄れる日本勢。このまま凋落してしまうのか？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/4fd21bf619a96ad488189897cd719376972bc961?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-11T08:30:09+09:00",
+      "category": "news"
+    },
+    {
+      "title": "イタリアが誇る珠玉のグランドツアラー　「マセラティ・ミストラル」とはどんなクルマなのか？(webCG)",
+      "url": "https://news.yahoo.co.jp/articles/ebda38da92fc7dd65459629a816abd03640d4872?source=rss",
+      "source": "webCG",
+      "published_at": "2026-12-11T08:04:17+09:00",
+      "category": "news"
+    },
+    {
+      "title": "次期「オデッセイ」は28年以降登場か。“独自予想CG”と新型「アヴァンシア」の隙間を埋める低床ボディや、次世代ハイブリッド×4WDにも期待(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/64f8cb09c51f15e294611065ef5566143c1c9c55?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-11T08:03:41+09:00",
+      "category": "news"
+    },
+    {
+      "title": "クルマのSDV化にインフラ整備……やること山積み!?　日本と海外の最新運転支援システムの未来(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/fdc5be5e93c42113c222998fdcd20b7e58c7a681?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-11T08:01:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【レクサスSCOOP情報】ラグジュアリーなスーパースポーツ  新型レクサスLFAII急展開　BEVではなくPHEVで登場する可能性が高い！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/aac4c07f023569d0668473e98988c3a1b2620150?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-11T07:31:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "現行「スカイライン」は「走行性能」が4.7点とオーナーから高評価！ 12月14日公開の新型は「走りの良さ」をどう継承する？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/961f668afe530228bbff1204e666edd41d45b755?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-11T07:06:24+09:00",
+      "category": "news"
+    },
+    {
+      "title": "使い方を間違えるとマジで危険!! 便利すぎるオールシーズンタイヤ！ 雪道性能と向いている地域を解説(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/35ec5f4a9cf9858e86b9ea2e2401dcdffd5d6cf4?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-11T07:06:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【F1カメラマン熱田護の「気合いで撮る！」】第144回：アブダビGPはレッドブルのフェルスタッペン選手が劇的優勝！ 2026年最終戦の雰囲気をお伝えします",
+      "url": "https://car.watch.impress.co.jp/docs/column/atsuta/2163777.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ディーゼル車は「ちょい乗り」が苦手!?　燃料代だけで選ぶ前に知りたいこと(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/8b8c449d3892b0b800b1ddf1c6778491d4dbcf53?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-11T06:01:03+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【自動車研究家“山本シンヤ”が聞いた「MORIZOがニュル24時間へ挑む理由」】第27回：モリゾウ不在で挑んだ6度目のニュル24時間レース、2台の「86」が使った“ウサギとカメ”作戦とは？",
+      "url": "https://car.watch.impress.co.jp/docs/series/morizo-nur24h/2163048.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "新型エルグランド対応の高耐荷重ホイール「MID WHEELS TracK」誕生 18インチ×7.5Jを先行リリース[Sponsored]",
+      "url": "https://car.watch.impress.co.jp/docs/topic/special/2162232.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "MOTO2イメージが冴える！ ブレンボ＆オーリンズで武装したトライアンフ新型ストリートトリプル798に震えた(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/178c704d35b052216f69a0c862d16bf54b4da62a?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T22:31:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "復活した「日産 ムラーノ」がイイぞ!! 米国にしかない2L直4VCターボが最高！ 上質な走りに驚き(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/a41137c6110dea56ba6b76a0ccc1820bc79052da?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T21:01:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日本のクルマ文化を世界に発信する「AKIBA JDM PROJECT」が始動。「東京コミコン2026」に出展…アンバサダーに下田紗弥加選手が就任(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/b48fc6b354e737351aa10cca0d1ce10a9cd318c1?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T21:00:09+09:00",
+      "category": "news"
+    },
+    {
+      "title": "EVは冬になると電池が激減!? 航続距離41％減の衝撃！ 電気を節約する意外な方法とは(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/aad73571b7d8be9712ac87e1135cbfff1af40a3d?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T20:01:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "穴あけ不要！ N-VANの荷室壁面を収納場所に変えるタックラックが便利すぎ(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/faba5eba2fb2f02e3cb6ed74fe0965e15cd8cfbf?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T19:06:03+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ちょっと古い「ヤリスクロス」の中古車相場が爆上がり中!? 新車から100万円近くアップ…“特定の仕様”のみが高騰するワケ(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/2c67b59c428355aba2766e927228267f6f6cfc1b?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T19:00:30+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トムトム、新CEOマイク・スクーフス氏が来日 AIが地図を生成する「オービスファウンデーション」を中心に据えた成長戦略を語る",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163696.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-10T18:21:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダアクセス、純正アクセサリー新アイテム「ディスプレイフィルム」 高機能PETフィルム採用で汚れや反射を軽減",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163755.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-10T18:09:53+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【マツダ渾身のエンジンは失敗作だったのか？】スカイアクティブX搭載の「マツダ3」に改めて試乗…実は驚くほど気持ちいいエンジンだった(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/ee77be659f1da0813710c1ea1c6904b09bf1a9ad?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T18:03:40+09:00",
+      "category": "news"
+    },
+    {
+      "title": "初代ステップワゴンは179万円台!! 2代目でスパーダ誕生！ 3代目では低床化も実現した名車の歴史(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/0764954bb4826ded1b1ca3c18b9c01689258c7a9?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T18:01:03+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「スターリア」日本導入が話題！個性派デザインが好評も、サイズに「大きすぎ」の意見…賛否は「注目度の高さ」の表れ？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/b9c29aba5365e88143c21b5a09f45569ac7cc136?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T18:00:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ランドローバー、「レンジローバーヴェラール」2027年モデルに「BELGRAVIA EDITION BLACK」「DYNAMIC S」導入",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163724.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-10T17:46:16+09:00",
+      "category": "news"
+    },
+    {
+      "title": "次期カローラ クロスに1.5Lハイブリッドは載るか!? トヨタの新エンジンから人気SUVの次を読む(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/522a8edf6fa9ac11fc7a933e0ba1eaf32e53680b?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-10T17:31:03+09:00",
+      "category": "news"
+    },
+    {
+      "title": "12月14日公開の新型「スカイライン」は“SUV”の予定だった!? “不発”だった「スカイラインクロスオーバー」からの“学び”とは(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/82f23d98424b9d1f3ab5306c3785c718ddb86b9b?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T17:30:11+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ハイブリッドが最新世代になった「クラウンスポーツ」に“400万円台”の極上中古車が急増している理由とは…現行仕様の新車とどちらがお買い得？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/957d535719909b3acbb4a7e92ba32a2179361a30?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-10T17:03:18+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トーヨータイヤ、ラリードライバーのダニア・アキール選手の挑戦を「OPEN COUNTRY」でサポート",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163715.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-10T16:19:48+09:00",
+      "category": "news"
+    },
+    {
+      "title": "TRD、50周年を祝うコンセプトカー「TRD“Super Street Concept”」を東京オートサロン2027で公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163636.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-10T15:43:23+09:00",
+      "category": "news"
+    },
     {
       "title": "雪で立ち往生したらエンジンを切れ!? 窓を開けても一酸化炭素中毒の危険！ 命を守る必需品とは(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/aa01536f93a81ef7bfb572ed00b99c554e43bfc8?source=rss",
@@ -263,6 +459,13 @@
     {
       "title": "Glydways、SkyDrive、スズキ、「次世代公共交通説明会」を開催",
       "url": "https://www.suzuki.co.jp/release/d/2026/1210/",
+      "source": "スズキ",
+      "published_at": "2026-12-10T00:00:00+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "人事異動について",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1210a/",
       "source": "スズキ",
       "published_at": "2026-12-10T00:00:00+09:00",
       "category": "press_release"
@@ -9127,251 +9330,6 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2155088.html",
       "source": "Car Watch",
       "published_at": "2026-11-11T09:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "改良から約10か月、「デリカD:5」が再び改良…専用デザインの「シャモニー」追加、値上げも。11月19日発表へ【販売店情報】(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/3e6841c2c72eb131efab9164fe3cd35d0729ddbe?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-11T08:30:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【調べてみた】軽の「ターボ」と「NA」のランニングコストの差。車両価格・燃料代・オイル交換費用を計算したら意外な結果に(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/5b59b1235fb59ac30cf473a3f5ed1d596995ede3?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-11T08:04:40+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ブリヂストンとeve autonomy、空気充填が不要な次世代タイヤ「AirFree」で無人搬送車の安定稼働を検証",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155326.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-11T08:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "同じ日産の軽でもこんなに違う!!　デイズとルークスはどんな人に向いている？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/ee1bf7269dd50a0e849651d8a1dc80398590234e?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-11T07:06:01+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【ハイブリッドは何万kmでモトが取れるのか】人気3モデルで検証。メリットは燃料代だけじゃないかも？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/7c23d8ee306ca18f013dd7f63bcd15a86ad5ebde?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-11T07:04:57+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トランプ大統領が軽自動車を評価、トヨタは米国内で軽トラック「KEI-01」のセミノックダウン生産とともにサイオンを立ち上げ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155344.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-11T06:34:50+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産の新・デザイントップはあのコンセプトカーに惚れ込んで入社を決意!! 次期型GT-Rの想いも言及(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/edacc2a526b0c8bfe63600b236e4b5ac299f40bb?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-11T06:30:59+09:00",
-      "category": "news"
-    },
-    {
-      "title": "軽トラにそこまでやる!?　「農道のポルシェ」スバル サンバーのこだわりがスゴい(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/783fd63e96f981a239c823253237ce1107acb222?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-11T06:01:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "フェラーリなどの高級車オーナーを狙う…日本市場で再起を図る､イタリアの名門バイクブランド｢MVアグスタ｣の戦略",
-      "url": "https://toyokeizai.net/articles/-/963213",
-      "source": "東洋経済オンライン",
-      "published_at": "2026-11-11T05:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トヨタ、ダイハツの軽トラを米国で組み立てて現地販売 米国の新ブランド「Scion by Toyota」で「KEI-01」など導入",
-      "url": "https://car.watch.impress.co.jp/docs/news/2154647.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-11T01:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "軽乗用EV新型「e SKY」が2027年次 RJC カー オブ ザ イヤーを受賞",
-      "url": "https://www.suzuki.co.jp/release/a/2026/1111/",
-      "source": "スズキ",
-      "published_at": "2026-11-11T00:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "『頭文字D』ファンは妙義山にGO！ 「道の駅しもにた」に新しい聖地誕生(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/629b520a93b99ce065b1343607bd445c300663f7?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T22:31:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "補助金20万円も出る！ エアコン付きバイク型モビリティ「リーン3」がよりお手頃に！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/7f986a8e71de2cf2951e74f1302582ecc473566a?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T21:01:01+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダ、2027年3月期第2四半期決算は過去最高の2輪販売などで売上収益13.2％増の12兆377億円、営業利益48.1％増の6487億円と増収増益",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155296.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T20:37:06+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ブリヂストンタイヤ装着チームがスーパーGTのGT500クラスでシリーズチャンピオン獲得 2016年から11連覇を達成",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155224.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T20:16:24+09:00",
-      "category": "news"
-    },
-    {
-      "title": "アーチオンの2026年4～9月期決算、販売好調で営業利益720億円確保　下期は中東情勢がリスクに(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/074fca01f8a0c47af2d5c7c6798647c3a56ec34a?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-10T20:15:14+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキ、新型軽EV「e SKY」が約1か月で4036台受注 2026年度第2四半期決算は売上収益19.4％増の3兆4192億円で過去最高",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155264.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T20:01:15+09:00",
-      "category": "news"
-    },
-    {
-      "title": "マミー型じゃないから足元ラクチン！ 極寒車中泊にも対応する寝袋に新色登場！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/dafafb752d11ef8dcbb318be9aeb021f39f13492?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T20:01:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "全日本ラリー王者の新井大輝選手が群サイでイベントを開催!! 頭文字の名シーンをご飯を頬張りながら見られるとか最高すぎ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/1e3bff8b7f33d2446ef5ff82a9d82ac97f4a0751?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T19:05:58+09:00",
-      "category": "news"
-    },
-    {
-      "title": "どでかいテスラの16インチ画面も一人で貼れる！　映り込みや反射を抑える専用保護フィルムがすごい(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/54613f2a567c4313e5bd2bd4dc1d588564b35d23?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T19:05:58+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【なんでもコスパが大事】クルマの寿命は“平均13年超”の時代へ…「装備バッチリで200万～300万円台の推しモデル」をピックアップ(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/07b8ad93400e766f96f57b7450f59d38ce235250?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-10T19:04:36+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキ、二輪車・ATVの世界累計生産台数1億台を達成",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155243.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T18:39:24+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキの2026年4～9月期決算、インド好調で売上高と純利益が過去最高　原材料高騰で通期予想は据え置き(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/3a338f978d5a99fffc359a2d27be4f6d125bfc1e?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-10T18:27:07+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキ、軽EV「eスカイ」受注1カ月で4000台超え　月販計画の4倍　鈴木俊宏社長「驚いている」(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/90a82763fb8cf2f8b721171b7cadc4b97e9dd1ab?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-10T18:21:55+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダN-VAN e:がキャンピングカーに！ 電源取りも余裕のEVキャンパーに大注目！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/ee0ff629b7a483c24766916c442e53936cc45ac5?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T18:00:59+09:00",
-      "category": "news"
-    },
-    {
-      "title": "シエンタとフリードは「3列目を使わない日」に差が出る!! 家族4人ならどっちを選ぶ？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/eaa73c436e46a32b8848bfdd3945cdcf8febfdb5?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T17:30:59+09:00",
-      "category": "news"
-    },
-    {
-      "title": "経産省が「CEV補助金」を見直し…従来の6〜8割に減額で「なだらかすべき」「政策が迷走」の声。BEV普及に急ブレーキ？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/373c79df72cc7a28ee85840a6784372441dd9396?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-10T17:30:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【検証】“新車で700万円級”がわずか3年で200万円以上値落ち…？ メルセデス・ベンツやBMWの中古車は本当にお買い得なのか(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/3bbc679cdcc47624e6bef03f8b661e2d8ee3e749?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-10T17:04:37+09:00",
-      "category": "news"
-    },
-    {
-      "title": "GRスープラは今買うべき!? それとも新型を待つ!? 生産終了で高騰する中古車価格と今後の行方(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/7bfc66f5b18b63a271a263be5e21feea1abdaf67?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-10T17:00:57+09:00",
-      "category": "news"
-    },
-    {
-      "title": "[トヨタイムズ記事] 【解説】トヨタの事業構造改革 持続的成長の展望は？",
-      "url": "https://toyotatimes.jp/toyota_news/financial_results_2027/003.html?padid=ag478_from_newsroom",
-      "source": "トヨタ自動車",
-      "published_at": "2026-11-10T17:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "キント、Vintage Club by KINTOの特選旧車レンタカーに 「スバル初代レガシィツーリングワゴン」追加",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155202.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T16:58:35+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スバルの2026年4～9月期決算、円安や関税影響減で2年ぶり増益　下期の販売拡大で通期営業利益1500億円を実現(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/da2e2ff0e161855a1df9fd1121894b9fddb0762b?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-10T16:40:11+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スバル、2027年3月期第2四半期決算の営業利益12.9％増で1160億円 通期営業利益予想1500億円を維持",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155176.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T16:17:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "レクサス改良「LX」、新車装着タイヤにダンロップのSUV用タイヤ「グラントレック」採用",
-      "url": "https://car.watch.impress.co.jp/docs/news/2155172.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-10T16:10:38+09:00",
-      "category": "news"
-    },
-    {
-      "title": "38.5万円の「GRカート」が話題！「子どもと楽しめそう」「ノア／ヴォクに積めて便利」の声…納期は27年3月以降も、課題は“走る環境づくり”？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/cdcf0e456889ee35baf9d546e48c1d3cc6169aa7?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-10T16:00:02+09:00",
       "category": "news"
     }
   ]
