@@ -1,6 +1,279 @@
 {
-  "updated_at": "2026-12-16T00:16:31.040171+09:00",
+  "updated_at": "2026-12-16T16:37:45.888194+09:00",
   "articles": [
+    {
+      "title": "ブリヂストンの月面探査車用タイヤ、2028年の月面着陸を目指してispaceが地上実証",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165363.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T16:30:43+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日産「ルークス」、三菱「デリカミニ」「eKスペース」が「自動車安全性能2026」総合評価4つ星獲得 国交省とNASVAが評価結果第3弾公表",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165345.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T16:27:11+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【日本でEVが売れないのは当然だった!?】ハイブリッドと燃料代の差は年1万円台　それでも「EVは売れる必要がある」事情(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/e20fb1cfd521fe5a07041c1a5ec08d8f8115ebc2?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T16:26:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "印マザーサン、曙ブレーキに対しTOB　2027年6月から買付開始(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/ce351ebfc7861283bbd3139f9409ee6546f2ae99?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T16:04:57+09:00",
+      "category": "news"
+    },
+    {
+      "title": "自動車重量税のEV特例加算、登録車は4200～9400円　軽は3000円　2028年5月以降の車検から(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/a94b46208f7c2f876c44d8ee859f6ff8145c4d80?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T15:37:12+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トラスト、セイコーコラボの「TRUST 50th記念ウオッチ」は追加メーターモチーフで555本限定",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165309.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T15:32:27+09:00",
+      "category": "news"
+    },
+    {
+      "title": "中型免許で乗れるビモータ！ イタリア気分満載のKB399が146万円で登場(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/0bce891d27c0e158801caf26d1b32ea79c9965c0?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T15:01:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダ・レーシング、2027年四輪モータースポーツ体制発表 2026年の振り返りと来季の展望も解説",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165320.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T14:59:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「レースはF1だけじゃない」佐藤琢磨選手が語る“インディ500”挑戦の原点と3勝目への覚悟",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165199.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T13:22:40+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ストリーモ、立ち乗り三輪モビリティでかご車をけん引できる物流倉庫仕様が白石倉庫で本稼働",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165235.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T12:53:40+09:00",
+      "category": "news"
+    },
+    {
+      "title": "パーク24の社長に實貴孝夫常務執行役員、2027年1月28日付　西川光一社長は代表権のない会長に(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/7a2b4011c6f136f0657194c111c708cd24d742e4?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T12:40:15+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ケータハム、新型EV「プロジェクトV」プロトタイプを「CES2027」ENEOSブースで米国初公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165228.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T12:38:42+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レクサス「LM」初の大幅改良モデルは2027～2028年登場か。“移動オフィス”機能のさらなる進化に期待も、エグゼクティブは2100万円超えが濃厚に(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/85015e6c106452b34d8a40d8d5e3f43153de3690?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T12:30:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "パーク24が情報漏えいの再発防止策、グループ統括のセキュリティー責任者新設　定期的に脆弱性診断(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/57fcfd1cede2fe86200e70aa41f9959e6af0f2f6?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T12:20:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【なぜセダンなのか】今どきの小学生が描くクルマはワンボックスばかり？ 新型「スカイライン」が“スリーボックス”にこだわる理由(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/b296fd2482b96adf4b3c2b188ab2c01ead817f95?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T12:20:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "政府、新卒採用のガイドラインを公表　従来より3カ月前倒し　2029年春入社の学生から(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/308c4a4a64cce8eb77c9c8560762071f04b3bd58?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T12:10:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "出光興産、「CES2027」初出展 全固体電池向け固体電解質や宇宙用CIGS太陽電池、EOポリマーを公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165178.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T11:56:45+09:00",
+      "category": "news"
+    },
+    {
+      "title": "パーク24、2026年10月期決算は増収増益　情報漏えいで特別損失計上も英国事業の税効果でプラスに(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/5cceb72bc907429a1e25e7274bcc4dd76f17a729?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T11:52:07+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「プリウス」に「GRスポーツ」追加のウワサ…27年の改良で「可能性あり」と販売店。起爆剤となるか？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/27cc92f882dcb37c79855b0673397a7de1b9ebc1?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T11:50:50+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダ・レーシング社長交代会見、渡辺康治氏がホンダ卒業を発表 安田啓一新社長は人材への投資とHRCブランドの進化を誓う",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165163.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T11:49:56+09:00",
+      "category": "news"
+    },
+    {
+      "title": "マツダ、川崎重工業など4社共同でマツダ本社工場宇品地区にガスコージェネレーションシステムを建設",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165177.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T11:39:18+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ランドクルーザーFJは非力なのか？　オーナーが納車直後に実感した意外に軽快な出足とは(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/0d7a8df241ec1d16c0f432da9bb3a7ed1d72ad81?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T11:31:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "佐藤琢磨選手、2027年はドレイヤー＆レインボールド・レーシングからインディ500に参戦",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165110.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T11:28:37+09:00",
+      "category": "news"
+    },
+    {
+      "title": "2WDで十分？　それとも4WD？　ハスラーの13万4200円差を本気で考える(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/5d404835836a9930b316c848fd6682b487ad7b58?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T11:01:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ほかではちょっと見られない「車内経由幕」も楽しめる!?　三重交通バスの方向幕(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/f9d87755358995796e5260098b32d5ed7d81b6cf?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T11:01:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "憧れのイタリアンチューンを中古で狙え!!　アバルト 124スパイダーの中古相場はいくら？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/8c5db334e74e324d85f9191f773377ef461c92ca?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T10:06:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "全日本トラック協会が2026年度の認定事業者を発表！　春の引越シーズン前に知っておきたい「引越安心マーク」とは？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/7e84c610c88ecea60997760d5f98b39424a5bffb?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T10:01:07+09:00",
+      "category": "news"
+    },
+    {
+      "title": "アーチオン、小型トラックから統合プラットフォーム採用の新製品展開へ 新型「ファイター」「デュトロ ZEV」に続く中長期施策公表",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165101.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-16T10:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ときには高年式車よりもオイシイ一台がある!?　Z34型日産 フェアレディZ NISMOを中古で探す(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/f650378e7905929893e156717ad379e4873ac87d?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T09:01:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "新型スカイライン登場でセダンに再注目!! 高級レクサスLSにスポーティなIS！国産セダンがやっぱり最高!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/83b9069b683957b7d8d97c81bbfefb3e7d118f8a?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T09:01:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "マツダ「CX-80」が2028年ごろに大規模改良か。パワートレインの進化に期待、27年モデルの“乗り心地改良”にも注目(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/90e34227bc702dc394717fc6628bf1ae6178a7a9?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T09:00:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「ランドクルーザー250」のディーゼルがついに復活！540万円台から、最大約51万円の値上げも…盗難対策強化で丸目も選択可能に(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/a40fea9f7526c341e631999b06d52ab0180c811b?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T08:30:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日産「セレナ」は早ければ2028年にフルモデルチェンジか。最上級「ルキシオン」大幅値下げと工場移管計画から読み解く“次期モデル”の姿とは？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/680ae440f5f889e13658a4ea049a02579fe04295?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T08:04:10+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタ、「ランドクルーザー250」ディーゼル車を一部改良　8カ月ぶりに販売再開　VXで51万円値上げ(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/8423eed69c022fbc02adda1870fa443eee71d1cc?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-16T08:04:07+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「ちょうどよさ」がさらに進化!!　フリードAIR EX待望の5人乗り仕様がやっぱり使いやすかった!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/52a825594838d1954de130c58b65278d8c277e7a?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T08:01:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "たった1速で何が変わる!? 「5MT」と「6MT」選ぶならどっち？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/722184ae32dd29c566aff15ba63fd543081f1bdb?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T07:06:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【わずか10日間で200台完売！】光岡の新型「LA1」に「カッコいい」の声。649万円～の価格や1.5Lエンジンに賛否も、販売店には注文殺到(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/c3786de81840aa0e3a5def6451571dc63ab9d7af?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-16T07:03:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "パーキングメーターは延長OK!? 何問わかる？ 「駐車ルールの落とし穴」6問(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/8fb7b03b0ccaf41d58b399f8197bdc161329fb59?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-16T06:01:04+09:00",
+      "category": "news"
+    },
+    {
+      "title": "メルセデスも追随したBMWの｢クーペSUV｣戦略。次世代EV｢ノイエクラッセ｣iX4が放つ存在感",
+      "url": "https://toyokeizai.net/articles/-/967281",
+      "source": "東洋経済オンライン",
+      "published_at": "2026-12-16T05:15:00+09:00",
+      "category": "news"
+    },
     {
       "title": "今度のタイプRは蹴れる？ シビック タイプRモチーフの公認サッカーボールがカッコイイ件(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/418f8fc1eea81ebfd07f1472babe5f6269c48286?source=rss",
@@ -8973,209 +9246,6 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2156778.html",
       "source": "Car Watch",
       "published_at": "2026-11-16T16:39:30+09:00",
-      "category": "news"
-    },
-    {
-      "title": "KiaのEVバン「PV5 パッセンジャー/カーゴ」レンタルサービス開始 24時間で1万1000円",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156757.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T16:15:35+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【危険運転の要件が明確化】認知度わずか2割？「自動車運転処罰法」改正の「3つのポイント」を解説…「より厳しく罰するべき」の声も(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/8333fd25583e66d77a4922daa601a30688c2e4bf?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-16T16:00:03+09:00",
-      "category": "news"
-    },
-    {
-      "title": "NISMO Festival at Fuji Speedway 2026を12月6日に開催",
-      "url": "http://global.nissannews.com/ja-JP/releases/261116-01-j",
-      "source": "日産自動車",
-      "published_at": "2026-11-16T16:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "4WDと6速MTの希少な組み合わせ!!　マツダ3「X Touring」が超希少なワケ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/96fd2fc7377a5482385479b0b68367e0921a5d8a?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T15:05:49+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トヨタ、「ライズ」に特別仕様車「Z“POWERFUL”」設定 一部改良でアースカラーの新色やType-Cポート追加",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156712.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T14:21:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ダイハツ「ロッキー」一部改良でハイブリッドの制御を変更 力強さと洗練された印象の特別仕様車「パワフル」設定",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156724.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T14:13:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ライズを一部改良するとともに、特別仕様車 Z“POWERFUL”を設定",
-      "url": "https://global.toyota/jp/newsroom/toyota/44986493.html",
-      "source": "トヨタ自動車",
-      "published_at": "2026-11-16T13:30:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "【S耐FINAL大感謝祭】スバル、S耐における5年間を総括 2027年からの新体制は12月6日の「スバルファンミーティング」で発表",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156682.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T13:14:12+09:00",
-      "category": "news"
-    },
-    {
-      "title": "タミヤのRCカー「デューンビートル クロス」を実車化　2027年3月に米国の砂漠レース「The Mint 400」出場へ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156640.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T12:37:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "先週のアクセスランキング（11月9日～11月15日）、新型スカイラインの投入時期に注目集まる - Car Watch",
-      "url": "https://car.watch.impress.co.jp/docs/rank/2156655.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T12:14:25+09:00",
-      "category": "news"
-    },
-    {
-      "title": "EV補助金130万円が消える!? 早ければ12月上旬に終了!! 新年度の補助金はどうなる？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/fedbd05af4dfbd12a1780b70e6eebe3e9dc017ae?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T12:00:48+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【なぜ今なのか】「ロードスター」に11年間設定されなかった“グリーン”にマツダが悩み抜いた理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/bda0c5de243645989a37f3080bd00af20b62a861?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-16T11:52:43+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ランクル250は見た目ほど扱いにくくない!!　3カ月乗ってわかった意外な長所5選(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/c26a7f3fa12b86544d07d96c06b134929d7f6edc?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T11:45:48+09:00",
-      "category": "news"
-    },
-    {
-      "title": "新型フォレスターまさかのカタログ値超え!!　S:HEV+アイサイトXで無給油1000kmも超快適!?(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/de40060a049edfd54d4a7fe8e6335f23a42ca64a?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T11:30:47+09:00",
-      "category": "news"
-    },
-    {
-      "title": "新型パジェロGSRは意外とアリ!?　エクシードより安いのに最上級グレードと同様の装備も!!(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/9443e080eaec2704d5dc65fcb1a58cfc5686f946?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T11:05:46+09:00",
-      "category": "news"
-    },
-    {
-      "title": "狭隘さん垂涎!?　城壁に囲まれた街並みを縫うように走るドイツ・マイセンの路線バス！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/7f0e5ffad530163e7b4db2318374563beacf4b85?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T11:00:46+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ノア/ヴォクシー、セレナ、ステップワゴン、デリカD:5のミニバン四天王は結局どれが買い!?(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/cc02596784e6f629d40742175b3306d5300e5650?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T10:05:46+09:00",
-      "category": "news"
-    },
-    {
-      "title": "1536時間働けますか？　コディアックの無人トラックが「64日間連続稼働」を記録(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/3e83f0f43944f329cf4089e8440ae62c86d2ed77?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T10:00:45+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「GRヤリス」や「GR86」をレンタルしてスポーツ走行できるKINTOの「MOSKIN」を体験してきた",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156505.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T10:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "27インチ自転車も飲み込む!!　ルークスは“送迎グルマ”として最強なのか(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/5700b50c062cd5a14f7a500d8e729e09a7aa4566?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T09:00:46+09:00",
-      "category": "news"
-    },
-    {
-      "title": "6MT復活だが…2ペダルの「WRX S4」も高い支持！ ユーザー評価は総合4.7点…「走り」「デザイン」「実用性」が好評(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/7184b34cf4db77379edd84f50b7889272c274c4d?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-16T09:00:03+09:00",
-      "category": "news"
-    },
-    {
-      "title": "苦境の序盤戦から大逆転でスーパーGT参戦初年度にチャンピオンを手にした「HRCプレリュードGT」進化の秘密とは？",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156471.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T09:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "レイズ、SEMAショー2026で「ドライビングエクスペリエンス」初開催 大勢の来場者が軽量＆高剛性ホイールを体感！",
-      "url": "https://car.watch.impress.co.jp/docs/news/2156059.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T08:06:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "WLTCモード23.1km/L!!　N-WGNは燃費でもN-BOXを超える実力派だった!!(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/87439d3a3ac7ae1356a768e7d35a8d346175134c?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T08:00:45+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スバル、6速MTの「WRX」7年ぶり復活　S耐で磨いたノウハウを投入　価格は548万円(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/189510a14f401dea002a54443136f50b791e4b85?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-11-16T07:51:38+09:00",
-      "category": "news"
-    },
-    {
-      "title": "たった4万4000円で1人多く乗れる!!　フリードAIR EXの6人乗りと7人乗りはどっちがお得？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/b2a06df4e4c89477b5294d49bd62a921c3e7a53b?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T07:05:45+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ちょっと写真で見る ホンダ特別仕様車「ステップワゴンe:HEVスパーダ ブラックエディション」",
-      "url": "https://car.watch.impress.co.jp/docs/news/photo/2156447.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-16T07:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ドアパンチされたらやるべきこと!! 相手が逃げても諦めるな!! 被害に遭ったときの正しい対処法(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/72cb7033678166a63df8f7b944215e7e67aadea5?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-16T06:00:44+09:00",
-      "category": "news"
-    },
-    {
-      "title": "激変する自動車産業をどう生き抜くか？メガサプライヤー｢アステモ｣が描く2030年代のクルマづくり",
-      "url": "https://toyokeizai.net/articles/-/964613",
-      "source": "東洋経済オンライン",
-      "published_at": "2026-11-16T05:00:00+09:00",
       "category": "news"
     }
   ]
