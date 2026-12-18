@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-18T07:41:33.955109+09:00",
+  "updated_at": "2026-12-18T10:57:46.473332+09:00",
   "articles": [
+    {
+      "title": "軽自動車が143万円から買える!? ワゴンRの実用性がスゴい！ スペーシアとスマイルにも注目(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/6fbd556865fe58e0a4b1a6890160378073a04e4d?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-18T10:05:56+09:00",
+      "category": "news"
+    },
+    {
+      "title": "アーチオンで一体化していく日野と三菱ふそう！ トラック開発部門の融合を進める『ARD8』とは？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/30652d658ef071d7f174b94bd899253d424df3a1?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-18T10:00:56+09:00",
+      "category": "news"
+    },
+    {
+      "title": "\"読み込み\"を待てる時間は｢2秒が限界｣…ネットの高速化で劇的に変わった《時間に対する感覚》の看過できない弊害",
+      "url": "https://toyokeizai.net/articles/-/966950",
+      "source": "東洋経済オンライン",
+      "published_at": "2026-12-18T10:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "日産自動車、「YOXO FESTIVAL 2027」に社内アイデアコンテストから生まれたコンセプトアイテムを出展",
+      "url": "http://global.nissannews.com/ja-JP/releases/261218-01-j",
+      "source": "日産自動車",
+      "published_at": "2026-12-18T10:00:00+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "ホンダ、認定中古車で買い取り保証付き残価設定型クレジット　選択肢増やして中古車販売拡大へ(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/bf5f713adce5b5f283d714c4ff2f8342a7678e5b?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-18T09:53:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "かわいいからって油断すると刺されるぜ!?　アバルト 595の中古相場と狙い目を指南!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/e8ebd2e0951f96f0421db02f2423087e5d23b604?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-18T09:00:58+09:00",
+      "category": "news"
+    },
+    {
+      "title": "米国製トヨタ新型「カムリ」が日本では430万円～！ 本国より約65万～130万円も安い日米価格差の実態(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/8bf6f6802e26cfa1f027a079e6487c105e15aee2?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-18T09:00:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「Tクロス」が輸入車3位に躍進！ 国産コンパクトからの乗り換えが絶えない理由とは？「300万円切り限定車」も販売を後押し(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/38deced079fe16c0f34737c45a599b733fbf8f12?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-18T08:30:09+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタ、レクサス初の3列シートEV「TZ」発売　ロングレンジの航続距離は707km　1250万円から(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/ae8334492027a5378c9575310fa51b02442b3bcf?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-18T08:16:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【新車価格30万円値下げでも話題】ホンダ「ZR-V」に“中古ならさらにお買い得”情報は本当？ 初期型なら総額250万円台～に落とし穴はあるか(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/0f33b5a844b03f4028cdf8e4c33fc946e98fc68b?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-18T08:04:22+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダの開発陣が改良した「ヴェゼル」を解説 プレミアム・スポーツ・アクティブの3方向で都市型SUVの価値を最大化",
+      "url": "https://car.watch.impress.co.jp/docs/news/2165437.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-18T08:00:00+09:00",
+      "category": "news"
+    },
     {
       "title": "三菱自動車、新型「パジェロ」国内で発売　すでに7000台以上を受注(日刊自動車新聞)",
       "url": "https://news.yahoo.co.jp/articles/501774599777cdf32396c6c204e7bd30aedb52cd?source=rss",
@@ -9344,83 +9421,6 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2157324.html",
       "source": "Car Watch",
       "published_at": "2026-11-18T10:58:22+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産アトラスF24を再雇用!?　EVに生まれ変わってグリーンコープに100台導入へ(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/a2547e497ba8e21bd1a7325aa1c85ed517ed6b98?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-18T10:01:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "アルパイン、市販最大クラスの11.5型大画面を搭載したディスプレイオーディオ「フローティング ビッグDA PRO」",
-      "url": "https://car.watch.impress.co.jp/docs/news/2157129.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T10:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スポーティなのに燃費27.6km/L!? 荷室も広くて使いやすい！ フィットRSとMAZDA3の実力(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/018639b397f063793bec057cc1e60ecf71c9b22e?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-18T09:01:01+09:00",
-      "category": "news"
-    },
-    {
-      "title": "フォーミュラE 2025/2026シーズンのチーム・タイトル王者JAGUAR TCS RACING、GEN4時代に向けたニューマシン「I-Type 08」公開",
-      "url": "https://car.watch.impress.co.jp/docs/news/2157199.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T09:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "5つの点が改良されたGR86 アプライドF、26年改良型で一般道をドライブ",
-      "url": "https://car.watch.impress.co.jp/docs/news/impression/2157289.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T08:53:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "史上最強のGRMNカローラ、リアの追従性も向上しクロスミッションの6速MTでさらに速いクルマに",
-      "url": "https://car.watch.impress.co.jp/docs/news/impression/2157287.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T08:35:16+09:00",
-      "category": "news"
-    },
-    {
-      "title": "前年比125.3％、「レヴォーグ」好調の裏側…走り好きに選ばれる「STIスポーツEX」、「レイバックS:HEV」追加が大きく後押し？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/9a66a26ce12b2b607a36c714c5f5034b3dc39dd0?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-18T08:30:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【約176万円も差がある！】新型「パジェロ」はどのグレードが買い？ 最上級“スーパーエクシード”より“GSR／GLS”に注目する理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/b27be02b6df7adea57be0a4b297f4c891d2b698d?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-18T08:06:30+09:00",
-      "category": "news"
-    },
-    {
-      "title": "フジテレビ、スーパーフォーミュラを舞台にした新ドラマ「SIDE by SIDE」 2027年4月スタート",
-      "url": "https://car.watch.impress.co.jp/docs/news/2157292.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T08:04:19+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ミニバンなのに走りがスゴイ!! エルグランドは5L級の加速!? 走りで選ぶ国産ミニバン2台(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/a7369f22bf8d85f0831093c7c5b99c11da12052b?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-18T08:01:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ダンロップ、韓国の3Dプリンターメーカー「カリマ」と協業して「国内法人向け3Dプリンター事業」スタート",
-      "url": "https://car.watch.impress.co.jp/docs/news/2157091.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-18T08:00:00+09:00",
       "category": "news"
     }
   ]
