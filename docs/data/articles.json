@@ -1,6 +1,160 @@
 {
-  "updated_at": "2026-12-21T13:20:03.913439+09:00",
+  "updated_at": "2026-12-21T21:39:54.469603+09:00",
   "articles": [
+    {
+      "title": "こんなアメ車風ミニバンが欲しかった！ ステップワゴンベースの新型サントアがステキすぎ(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/db41ea610c0c84c931801662cb22bda8df1e33c5?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T21:01:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "中国政府は自動車産業に37兆円支援で覇権へ王手！ 対する日本メーカーが闘う手段と希望(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/875028f37a1d45848937fe6bf8afccf41dd8eaab?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T20:00:59+09:00",
+      "category": "news"
+    },
+    {
+      "title": "あれ？ 点いてた警告灯が消えた！ 「直った」と思う前に確認したいこと(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/7140ea3d62ec02391d46825c7b4a9f2b23342ac3?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T20:00:59+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レクサス新型TZにモデリスタ登場！ 22インチ鍛造ホイールがド迫力(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/bc6b90b45f7c52ae32144b9c9018b337e72417f7?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T19:05:57+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「アルファード」が象徴する“オラオラ顔”の時代に変化!? 新型「エルグランド」や「デリカD:5」の躍進が示す「ピボット」とは(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/def341c9450b53067e6a203f570b47575eed6301?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-21T18:03:44+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ジープなのにFFで燃費19.4km/L!? 9年ぶりに全面刷新した新型「コンパス」の実力とは(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/842afc752904c048aa44ff7d70af20852eab8c67?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T18:00:57+09:00",
+      "category": "news"
+    },
+    {
+      "title": "D-SPORT、ムーヴ・タント・タフト用「スポーツエアフィルター」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166620.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T17:34:46+09:00",
+      "category": "news"
+    },
+    {
+      "title": "雪道を走ったあと、ボディだけ洗ってもダメ！ クルマの下に残る「白い汚れ」の正体(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/eb1dc4f4a3f4ad7c1399e45d5731f4c683b69002?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T17:30:56+09:00",
+      "category": "news"
+    },
+    {
+      "title": "キャムショップ、「頭文字D名言アクリル御守り」のイベント限定“ゴールド仕様”を東京オートサロン2027で先行販売",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166603.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T17:30:36+09:00",
+      "category": "news"
+    },
+    {
+      "title": "オンリーワンでもダメですか？？ 代わりがいないのに消えた名車4選(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/296bcff0624feb208cd1cbf938a0d7e58c12b622?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T17:05:55+09:00",
+      "category": "news"
+    },
+    {
+      "title": "レクサス新型「TZ」にLIXILの「PremiAL R70」初採用 リサイクルアルミ使用比率70％で製造時CO2排出量を約55％削減する循環型低炭素アルミ",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166592.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T16:39:31+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トミカ、新年を祝うくじ形式の「福宴トミカ」 おせち料理と干支の未を題材にした全6種をラインアップ",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166583.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T16:15:47+09:00",
+      "category": "news"
+    },
+    {
+      "title": "HKS、究極形の「THE HKS スカイライン GT-R BNR32 Dimension Z」など東京オートサロン2027に出展",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166571.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T16:03:42+09:00",
+      "category": "news"
+    },
+    {
+      "title": "なぜ979万円ではなく1229万円が選ばれる？ ボルボ「ES90」の最上級グレードが約7割を占める理由を比較試乗で探る(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/dd08b6c523ab6463163c844251c693d612b692a9?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-21T16:00:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "無限、「ヴェゼル RS」用無限パーツの適合を拡大 サイドデカール、スポーツサイレンサー、パフォーマンスダンパーなど",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166558.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T15:44:27+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ゲンブ、ハイエースの車高調整を素早く簡単に行なえる「ハイトアジャスメントツール」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166549.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T15:41:24+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ナビタイム、高速料金を地図上に一覧表示する新機能を「渋滞情報マップ by NAVITIME」で提供開始",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166527.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T15:35:48+09:00",
+      "category": "news"
+    },
+    {
+      "title": "初代BRZを胸元に！ SUBARU公式ライセンスTシャツ発売(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/4ff1f18e5a77cd6c26f08a7cd7f6017835c970d7?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-21T15:00:53+09:00",
+      "category": "news"
+    },
+    {
+      "title": "エーモン、女性社員発の新ブランド「イマ」第1弾商品を東京オートサロン2027で先行販売",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166508.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T14:18:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "JVCケンウッド、「ケンウッド」が創業80周年 記念活動「JVCKENWOOD Anniversary」展開中",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166503.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T13:50:44+09:00",
+      "category": "news"
+    },
+    {
+      "title": "自工会、令和9年度税制改正大綱に佐藤会長がコメント 電動車の「車両重量に応じた課税方式」変更を評価",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166489.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T13:24:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「グランツーリスモ7」でプロドライバーの記録に挑戦 ダンロップが東京オートサロン2027出展概要発表",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166480.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-21T13:21:44+09:00",
+      "category": "news"
+    },
     {
       "title": "マツダ、「MAZDA SPIRIT RACING 3」の参考出品や新型「CX-5」カスタマイズ車両など東京オートサロン2027出展",
       "url": "https://car.watch.impress.co.jp/docs/news/2166457.html",
@@ -8987,48 +9141,6 @@
       "url": "https://toyokeizai.net/articles/-/964873",
       "source": "東洋経済オンライン",
       "published_at": "2026-11-22T05:30:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【何が起きた？】マツダ「CX-70」わずか3年で廃止へ。日本の「CX-60」と「CX-80」が同じように統合される可能性が低い理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/92212bcefc17c38c69b57f896b331ec12219b446?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-21T19:03:51+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「キックス ロッククリーク」発売まであと約1カ月。「通常モデルより好み」の声も… 2WDが約8割＆ファミリー層にも人気の理由とは(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/0b7ed5ff46b7200801410190ae64cd5f3bcaebbc?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-21T18:02:21+09:00",
-      "category": "news"
-    },
-    {
-      "title": "米で「CX-70」が販売を終了した納得の理由。「CX-60」への影響と「ラージ商品群」の未来はどうなる!?(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/ecc9cb5afffecfcc2f982c6c5617c53b7c7fa69e?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-21T17:30:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【装備充実なのに“廃止”も!?】受注再開したトヨタ「ライズ」の意外な変更点…販売店で聞いた納期と乗り出し価格の実情(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/348b433a3d44609e77c613f096aee37931619004?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-21T17:00:26+09:00",
-      "category": "news"
-    },
-    {
-      "title": "太田格之進選手が初のスーパーフォーミュラチャンピオンに、第11戦は岩佐歩夢選手が優勝",
-      "url": "https://car.watch.impress.co.jp/docs/news/2158441.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-21T16:26:55+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【74万円差で218psの高性能版も！】新型「ルノー 5」と「アルピーヌ A290」が日本発売…575万円と649万円で何が違う？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/feb4bd6ad4a00e5444d3a89b9c09696675974229?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-21T16:00:28+09:00",
       "category": "news"
     }
   ]
