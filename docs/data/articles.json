@@ -1,6 +1,181 @@
 {
-  "updated_at": "2026-12-23T08:41:19.419388+09:00",
+  "updated_at": "2026-12-23T14:00:45.733831+09:00",
   "articles": [
+    {
+      "title": "【軽初のストロングハイブリッドが登場！】ダイハツが新開発「eスマートハイブリッド」を公開。燃費は20～30％向上、2027年春ごろ発売へ(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/aec011dabbd6face369d897b830f3e4c32cc1c56?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-23T13:50:16+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタ、2027年の生産計画は1000万台　国内は340万台　北米のHV増産などで4年ぶりの大台超えへ(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/74cd2ffbb43075b5e1c0e439db28cdc2372a5be4?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-23T13:01:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "横浜ゴム、ヴィシャカパトナム工場で新たな生産ライン増設 インドの乗用車用タイヤ生産能力を年産620万本へ増強",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167253.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T12:57:32+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタ、元町工場量産ラインの全面改修を決定 2029年に生産停止、2033年再開予定",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167257.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T12:46:59+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタ、「技術IR」で次世代THSを組み込んだ新型直列4気筒1.5リッターエンジン公開 次期カローラなど広く搭載か？",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167250.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T12:36:45+09:00",
+      "category": "news"
+    },
+    {
+      "title": "コンチネンタル、日本未発売のオールテレーンタイヤ「CrossContact A/T2」を東京オートサロン2027に参考出品",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167241.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T12:34:35+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【予想CG公開】レクサス「GX」の大幅改良は2028年以降が有力…期待のパワートレインや価格はどうなる？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/bea435498a6e1fa9469d969d2e0ffb53d77199b0?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-23T12:30:24+09:00",
+      "category": "news"
+    },
+    {
+      "title": "横浜ゴム、リバティーウォーク「シビックTYPE R（EK9）」や織戸学選手の「ポルシェ911 GT3」など東京オートサロン2027に展示",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167237.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T12:20:44+09:00",
+      "category": "news"
+    },
+    {
+      "title": "2026年11月の欧州新車販売、7.3％増で10カ月連続プラス　EVがパワトレ別で最多に　欧州自動車工業会(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/5cd0f54f86bde1f309362b32d7e665b27cd75919?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-23T12:03:40+09:00",
+      "category": "news"
+    },
+    {
+      "title": "シートヒーターとエアコン暖房ではどちらがお得？　冬の電力と燃費を考える(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/04d47afcafaff82c192f43fbf0d3163636f6c1b2?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T12:01:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スズキ、「Hayabusa Tuned by JURI」国内30台限定発売 価格297万円の「ストリートファイター6」コラボモデル",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167213.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T11:51:41+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【異例】約30万円値下げで話題の「ZR-V」。400万円切りの「Z」が売れ筋…440万円の「RS」も追加し打倒「ハリアー」なるか!?(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/5df99fd89a6a455c382721d8f17cbe4b117cc221?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-23T11:51:28+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタに軽があることを知ってた!?　ピクシス エポックは身近な販売店で買える庶民派モデル(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/502b91d0ec562e8ee6c0b991a3a0d4aee11e6f4e?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T11:46:07+09:00",
+      "category": "news"
+    },
+    {
+      "title": "フィットはなぜ売れなくなったのか？　フリードの躍進とN-BOXの大ヒットから読み解く「ホンダらしさ」の変化(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/95a14d932e77e63b157883bbf7cfe63242df1883?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T11:31:08+09:00",
+      "category": "news"
+    },
+    {
+      "title": "スズキ、パキスタンで660㏄エンジンを搭載した軽自動車サイズの新型「キャリイ」投入",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167197.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T11:27:22+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ダイハツ初代コペンは60km/hでも楽しい！　4気筒ターボの軽オープンを今選ぶ理由(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/c4bfa6c2ee228a3344a44aed18ab38532e47d42f?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T11:06:07+09:00",
+      "category": "news"
+    },
+    {
+      "title": "関東自動車・6E・7E・日野ブルーリボンそして元つくば万博連節バス・ボルボB10Mの撮影会が濃厚すぎた!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/bb33e8a53b22612964d9cad7c06cc926b12c810c?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T11:01:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ランドローバー、「ディフェンダー」2027年モデルに新たな「アトラスカラー」全6色導入",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167146.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T10:30:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "教えたいけど秘密にしておきたい!?　マニアが惚れる「過小評価」セダン、マツダ3＆アテンザの魅力(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/4de9b52f5c447aea906df6b5287f66ba218d70f8?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T10:06:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "インドネシアに同国初のEVトラック工場！　ASEAN地域でも中国トラックメーカーが攻勢!?(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/79622819e3b3de375eb021bdf9e272ac62c0ca1c?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T10:01:06+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ナビタイムジャパン、年末年始の高速道路渋滞予測を発表 最長は1月2日18時ごろの東北道上り岩舟JCT→浦和IC間約55km、下りピークは12月30日",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167133.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T10:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "トヨタGR、初心者向けの「GAZOO Racing Rally Challenge Entry」を2027年から開始",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167126.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T09:29:52+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダ オデッセイが販売終了へ!? コンパクトなフリードは大人気！ 燃費28.0km/Lのシエンタもスゴい(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/67ad63b813c7dbee724a1cb833a02f9019f6f2f6?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-23T09:06:05+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【加速で0.8秒差】スバル「BRZ」は6速MTと6速ATでキャラクターが別物！ ギア比のロジックと先進運転支援装備の意外な差が話題に(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/9638c1093b0cef2b64876ea3c7bb902a2c46bed8?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-23T09:00:38+09:00",
+      "category": "news"
+    },
+    {
+      "title": "EMT、日本市場向け自動車ブランド「EMTA」初期販売店パートナーと契約調印式開催",
+      "url": "https://car.watch.impress.co.jp/docs/news/2167085.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "category": "news"
+    },
     {
       "title": "27年登場の新型「CX-3」はどんなモデルに？「春ごろのウワサ」と販売店…1.5Lマイルドハイブリッド搭載、後席拡大で“ミニCX-5”か(carview！)",
       "url": "https://news.yahoo.co.jp/articles/ace99c762650090f81bcfa52c3c1d40c9f126028?source=rss",
@@ -112,6 +287,27 @@
       "source": "Car Watch",
       "published_at": "2026-12-23T00:00:00+09:00",
       "category": "news"
+    },
+    {
+      "title": "スズキおよびスズキ自販熊本、熊本県熊本市と災害時における車両貸与等に関する協定を締結",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1223a/",
+      "source": "スズキ",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "スズキ、「Hayabusa Tuned by JURI」を日本国内で発売",
+      "url": "https://www.suzuki.co.jp/release/b/2026/1223/",
+      "source": "スズキ",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "press_release"
+    },
+    {
+      "title": "スズキ、パキスタンで660㏄のエンジンを搭載した軽自動車サイズの新型「キャリイ」を発表",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1223/",
+      "source": "スズキ",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "press_release"
     },
     {
       "title": "名門RPMマフラーがカスタムジャパンから販売！ 伝統の定番モデルもスタンバイ(ベストカーWeb)",
@@ -9470,55 +9666,6 @@
       "url": "https://news.yahoo.co.jp/articles/a078ecd0c253f2ee6f86ca7d973e63ae660763e7?source=rss",
       "source": "ベストカーWeb",
       "published_at": "2026-11-23T15:00:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【軽にも“本格ハイブリッド”が来る？】ダイハツとスズキ、先に市販化するのはどっち？ 軽BEVとは違う新たな選択肢に注目(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/910dfc6ec56dadd2018681cc73c751945deead6a?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-23T11:51:22+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ミライースじゃなくピクシス エポックを選ぶ理由!! トヨタ販売店で買える軽の安心感(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/4b3b3439288cb658275e01fed69365b57718e031?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-23T11:05:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "長期の実証実験が続く自動運転バス「GIFU HEART BUS」は今どーなってる？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/c79c6fb760fa0db5042af2b2f3a02333925e0aea?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-23T11:00:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダアクセス Honda Dog が「Sippo Festa 2026冬」に参加します",
-      "url": "https://www.honda.co.jp/ACCESS/dog/event/20261205_sippofesta.html?from=RSS",
-      "source": "Honda",
-      "published_at": "2026-11-23T11:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "最新F1マシン「AMR26」が東京駅構内に登場 「Honda Racing Pit Garage in Tokyo」開催中",
-      "url": "https://car.watch.impress.co.jp/docs/news/2158499.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-23T10:58:53+09:00",
-      "category": "news"
-    },
-    {
-      "title": "俺なんかしたっけ!? 白バイとパトカーに囲まれたヤバい経験(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/4320df05749600fe3c42f3967d4a90bdc967ade3?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-23T10:00:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「ランクル250」のディーゼルが12月以降“復活”も、価格や購入のハードルに不満の声…“枠わずか”で発売前に“受付終了”か【販売店情報】(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/3463e1a2308270c9d302993927f6042d4a2edefa?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-23T09:00:38+09:00",
       "category": "news"
     }
   ]
