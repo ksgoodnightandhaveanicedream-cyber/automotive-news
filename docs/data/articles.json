@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T22:11:05.477114+09:00",
+  "updated_at": "2026-12-26T04:35:51.660111+09:00",
   "articles": [
+    {
+      "title": "マグネット式で簡単着脱。スマホのナビも見やすいタンクバッグが画期的な件(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/ae6d04fb5c87017becc35a23c290d2ce73074fe0?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-25T22:31:04+09:00",
+      "category": "news"
+    },
     {
       "title": "荷物を積んでも走りが変わりにくい!?　プロボックスの仕事仕込みの足まわりを解説(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/1398ad33a38dc84fd11f74c48ba1e0c4d4fca19f?source=rss",
@@ -9939,34 +9946,6 @@
       "url": "https://toyokeizai.net/articles/-/964883",
       "source": "東洋経済オンライン",
       "published_at": "2026-11-26T05:30:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【まるも亜希子の「寄り道日和」】「10ベストカー」試乗会の季節がやってきました",
-      "url": "https://car.watch.impress.co.jp/docs/column/marumo/2158882.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-26T00:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "シャオールとスズキ、スズキ商店オリジナル知育玩具3種類を発売",
-      "url": "https://www.suzuki.co.jp/release/d/2026/1126/",
-      "source": "スズキ",
-      "published_at": "2026-11-26T00:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "エリーパワーとスズキ、定置用リチウムイオン電池の開発・量産に向けた「蓄電池に係る供給確保計画」が経済産業省より認定",
-      "url": "https://www.suzuki.co.jp/release/d/2026/1126a/",
-      "source": "スズキ",
-      "published_at": "2026-11-26T00:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "グレー×パープルの異色ジムニー！ カスタムのニューウェーブ「CODE20」が妖艶すぎる(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/2e382b3e60d34efc9446b92206385ca6d72dd850?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-25T22:31:02+09:00",
       "category": "news"
     }
   ]
