@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-28T05:25:41.330827+09:00",
+  "updated_at": "2026-12-28T09:39:47.848935+09:00",
   "articles": [
+    {
+      "title": "「ジャンプスタートで救援はダメ」って本当？　ハイブリッド車は危険！　令和のバッテリー上がりはJAFへ即連絡(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/a0ff99ce374388e0c8e7e872001dc3983c45cf70?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-28T09:30:50+09:00",
+      "category": "news"
+    },
+    {
+      "title": "連載「銀幕の名車たち」ぼくはうみがみたくなりました × ステップワゴン　偶然出会った4人につながりを思い出させた車(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/4177b667fa9f290bf4f58f856d6f9e1dafafe407?source=rss",
+      "source": "日刊自動車新聞",
+      "published_at": "2026-12-28T09:27:23+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ホンダ「エレメント」が29年にも復活へ。米ディーラー向け説明会でその存在が明らかに!? HEV搭載は確実…日本導入の可能性は？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/436f0a70338e131169fe5a2af47344bc4525984a?source=rss",
+      "source": "carview!",
+      "published_at": "2026-12-28T09:00:24+09:00",
+      "category": "news"
+    },
+    {
+      "title": "フォルクスワーゲン「ゴルフR」「ゴルフGTI」をサーキットで乗り比べ！",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2167259.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-28T09:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "1250万円からのレクサスTZ､開発者が語る｢味磨き｣：Cd値0.27の空力と静粛性､LBX並みの取り回しを両立した3列BEVの狙い",
+      "url": "https://toyokeizai.net/articles/-/968096",
+      "source": "東洋経済オンライン",
+      "published_at": "2026-12-28T08:45:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【注意】大雪の立ち往生、窓を開けても一酸化炭素がヤバい濃度に【エンジン停止が基本】(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/2d3af01d72cbb715510642ac43abf2f792b1c760?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-28T08:30:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "オジサン臭さとは無縁だ！ クラウンセダンにプレリュードも!! 30代が選ぶイケオジの愛車3選(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/71a5b1126df19054a721e43a86782cee6b0b7636?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-28T08:00:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【熱田護のF1インタビュー】ホンダ卒業間近のHRC 渡辺康治社長に四輪のこと、二輪のこと、自身のこと、いろいろと話を聞いてきました",
+      "url": "https://car.watch.impress.co.jp/docs/news/interview/2168254.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "「チェーン規制」はスタッドレス車もチェーン必須 冬用タイヤ規制との違い(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/ac41e086c4460aee5e614bac345dde4f79c8b69b?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-28T07:05:48+09:00",
+      "category": "news"
+    },
+    {
+      "title": "au/KDDI、スーパーGTとスーパーフォーミュラサポートチームファン感謝祭 坪井翔/山下健太選手や小林可夢偉/小林利徠斗選手らと交流",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168435.html",
+      "source": "Car Watch",
+      "published_at": "2026-12-28T05:39:00+09:00",
+      "category": "news"
+    },
     {
       "title": "【日下部保雄の悠悠閑閑】すぎゆく2026年",
       "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2168271.html",
@@ -9358,55 +9428,6 @@
       "url": "https://news.yahoo.co.jp/articles/844811130549f9241f65b41ef311d380daf46974?source=rss",
       "source": "ベストカーWeb",
       "published_at": "2026-11-28T10:00:55+09:00",
-      "category": "news"
-    },
-    {
-      "title": "これぞ「究極のカローラ」!? もうひとつの頂点「GRカローラ MORIZO RR」は「GRMN」とどう違う？開発中の“プロトタイプ”の走りが極上すぎた(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/7c31f4913fb00a47f422f8ba93d30b47fdd66f23?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-28T09:00:41+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「スペーシア」がまもなく改良へ！「Gリミテッド」追加や安全機能が充実…新型「スペーシアベース」も投入し打倒「N-BOX」へ【販売店情報】(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/038989de0e19a4bf66dd23afc2b93450e2b6b9bb?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-28T08:30:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【デリカミニほど本格的じゃなくていい!?】日産「ルークス」のアウトドア仕様が狙う意外な方向…あえて悪路性能を追求しなかった理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/d581b2d9dd8f0c3a7a4c63c022d4816243c1fe4c?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-28T08:02:28+09:00",
-      "category": "news"
-    },
-    {
-      "title": "95psの軽BEVが想像以上にスポーティ!!　プロがスーパーワンを「レーシングマシン並」と評価した!?(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/4e13a599521c05520ad4f68020f56edaf36804d0?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-28T08:00:57+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日本復活からわずか9カ月で次期「CR-V」が予告される！ 次世代ハイブリッドやプラットフォームを採用する7代目の実力や予想価格帯は？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/919dccb66b613e64813c78177fa82a67aaafc7f7?source=rss",
-      "source": "carview!",
-      "published_at": "2026-11-28T07:01:54+09:00",
-      "category": "news"
-    },
-    {
-      "title": "300万円台の個体が狙い目!!　買うなら「今でしょ！」の3代目シビックタイプR(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/89ca4c08eb9a81ecc6139cab3d38a549547dcce5?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-28T06:00:56+09:00",
-      "category": "news"
-    },
-    {
-      "title": "アメリカのローカルミートでも驚くほど出会う日本車のカスタム…テメキュラのカーズ＆コーヒーに見るJDM文化の浸透",
-      "url": "https://toyokeizai.net/articles/-/964840",
-      "source": "東洋経済オンライン",
-      "published_at": "2026-11-28T05:45:00+09:00",
       "category": "news"
     }
   ]
