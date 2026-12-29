@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-29T19:30:40.986289+09:00",
+  "updated_at": "2026-12-30T03:33:23.569082+09:00",
   "articles": [
+    {
+      "title": "クラウンスポーツ、やっぱりかっこよくないか!?　乗ったら歴代クラウンの「あの味」がした件(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/02ce5dbb7c351d10169096b1a7e2f41ef5727637?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-29T21:00:54+09:00",
+      "category": "news"
+    },
+    {
+      "title": "さよならオデッセイ!!　数奇な運命に翻弄された名車がまもなく販売完全終了…歴代32年間5代を写真で見納め(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/bd592d0a2a7b0306bf01f8f5fa41b0fac1d2847a?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2026-12-29T20:00:54+09:00",
+      "category": "news"
+    },
     {
       "title": "残クレで3年ごとに乗り換えるのはお得か損か!? 支払総額と月々の負担を5年契約と比べてみた(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/254f2a5cbdb0e7918a05564bd98698309318dce8?source=rss",
@@ -9533,41 +9547,6 @@
       "url": "https://toyokeizai.net/articles/-/965789",
       "source": "東洋経済オンライン",
       "published_at": "2026-11-30T05:15:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "【日下部保雄の悠悠閑閑】ラリーはやっぱり面白い！",
-      "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2159655.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-30T00:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "レイズ、TEAM DAYTONAのオフロード系メッシュホイール「M8」に洗練された特別仕様「ブラックエディション」登場[Sponsored]",
-      "url": "https://car.watch.impress.co.jp/docs/topic/special/2158469.html",
-      "source": "Car Watch",
-      "published_at": "2026-11-30T00:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スズキ、多目的電動台車「MITRA」事業を開始",
-      "url": "https://www.suzuki.co.jp/release/d/2026/1130/",
-      "source": "スズキ",
-      "published_at": "2026-11-30T00:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "「X TAKEOVER JAPAN 2026」開催!! テスラオーナー約2000人がパシフィコ横浜に集結(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/27bb86ac961f4955cb2b4308a935152b935b76ac?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-29T23:15:45+09:00",
-      "category": "news"
-    },
-    {
-      "title": "トヨタSUVに履帯で雪山完全武装!!　SEMAで披露された「スノーハンター」がカッコ良すぎる!!(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/e8caa9cea52568cd69346e7f3454660ec3b6bd6b?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-11-29T22:30:44+09:00",
       "category": "news"
     }
   ]
