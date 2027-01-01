@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T01:24:55.384744+09:00",
+  "updated_at": "2027-01-02T07:33:47.766648+09:00",
   "articles": [
+    {
+      "title": "メルセデス･ベンツ｢GLB350 4MATICエレクトリック｣《最高出力354PS､走行距離680km》スペックに隠れた圧倒的安全性",
+      "url": "https://toyokeizai.net/articles/-/968420",
+      "source": "東洋経済オンライン",
+      "published_at": "2027-01-02T05:15:00+09:00",
+      "category": "news"
+    },
     {
       "title": "先代ハリアーは200万円切り、現行型は260万円台も！　新車は約440万円からのハリアー 中古で買うなら先代60系か現行80系か？(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/11219bb7e0b18aba111024644e0c1dc2427aefb5?source=rss",
@@ -8938,41 +8945,6 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2161368.html",
       "source": "Car Watch",
       "published_at": "2026-12-03T08:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "3列7人乗りSUVの新型ベンツGLBが凄い！　航続距離680km 354馬力の電動4WD！ 899万円で日本発売！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/1f69596464ff5d9b7dc5f173e046b7e091844298?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-03T07:31:04+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ホンダの新型EV、ゼロシリーズ改め「アルファ」　インドで世界初公開　日本で2027年中に発売(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/fc022b97a048c7ff70b0ca0a4e49714ce4361217?source=rss",
-      "source": "日刊自動車新聞",
-      "published_at": "2026-12-03T07:23:33+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「似た者同士」なのに売れ行きは大違い……その差はどこでついた!?(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/b22aa6fa55f083fe1392d9f77ae129e93a41de18?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-03T07:06:03+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「ランクル70」12月に一部改良か…伝統の「ガッツミラー」廃止へ、価格は510万円説も！ 待望の受注再開で普通に買えるようになるのか？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/b99819691e338d4b751a2d232fc8d23b502cc642?source=rss",
-      "source": "carview!",
-      "published_at": "2026-12-03T07:05:33+09:00",
-      "category": "news"
-    },
-    {
-      "title": "雪の降る量や頻度で使い分けよう！ 布製と金属製が選べる最新タイヤチェーンをチェック！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/37507f6c23f86777e162695e57c23a940c8aedb8?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-03T06:01:03+09:00",
       "category": "news"
     }
   ]
