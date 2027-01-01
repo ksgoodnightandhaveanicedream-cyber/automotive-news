@@ -1,11 +1,88 @@
 {
-  "updated_at": "2027-01-01T09:01:47.225479+09:00",
+  "updated_at": "2027-01-01T16:53:58.732715+09:00",
   "articles": [
+    {
+      "title": "【次こそ全面刷新か】次期「プロボックス」に期待されるのはどんなアップデート？ パワートレーンや必須の装備、予想CGも公開(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/12460f2b98c3d20ce7d5f93476e82028749998ee?source=rss",
+      "source": "carview!",
+      "published_at": "2027-01-01T16:00:01+09:00",
+      "category": "news"
+    },
+    {
+      "title": "新型スカイライン6速MTにGRセリカRally1も!!　東京オートサロン2027注目の出展車両をメーカー別に写真50点一気見！(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/3c23d478eac44308b6524a525b2bb6ff0a8e4f5f?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T12:00:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "雪が降っていないのに「雪マーク」が点灯！　なぜクルマは外気温3℃で警告するのか？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/00cc1aa39cadf593be32453402a68fa771c50eb1?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T12:00:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【デザインのプロが絶賛！】アウディが国際デザイン賞で4冠…1001psのスーパーカーと中国向け大型SUV、その姿とは？(carview！)",
+      "url": "https://news.yahoo.co.jp/articles/1e96c300f07abf93c6d41d00ae101408cbdd14ec?source=rss",
+      "source": "carview!",
+      "published_at": "2027-01-01T11:50:13+09:00",
+      "category": "news"
+    },
+    {
+      "title": "新型スイフトスポーツが1トン切りで復活へ！　ワゴンRもついにスライドドア化か!?　2027年に出る新型車【スズキSCOOP情報】(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/a5fd9cc644eb2b7d0699eaa52233d9dbd715f1de?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T11:05:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "【令和9年1月のバス占い付き】丁未の年だから羊神社に行ってきた！　バスの方が楽な理由満載のパワースポット？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/3cfc23c9d5d89ac5487a754927428ecd555023fa?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T11:00:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "新型タントに軽初の強ハイブリッド!?　ルーミーにライズも大進化へ！　2027年に出る注目新型車【ダイハツSCOOP情報】(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/a67a9a1ff286fbb024d9bf8e7aa947d85b03b0f0?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T10:05:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "通信用の光ファイバで車両位置や火災を検知！　国土交通省が鹿島建設などが行なう「自動物流道路」の実証実験を公開(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/492c6ec0789037fc99bf18adef129fc0099bcf91?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T10:00:49+09:00",
+      "category": "news"
+    },
+    {
+      "title": "ダイハツの「小さく、軽く、安く」を目標に作り上げた第2世代の軽自動車向けストロングハイブリッド「e-SMART HYBRID」を解説",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168687.html",
+      "source": "Car Watch",
+      "published_at": "2027-01-01T10:00:00+09:00",
+      "category": "news"
+    },
+    {
+      "title": "片岡英明氏が選んだ「2026年・オレのベスト5」ベストカー執筆陣が選ぶ印象に残った5台!!(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/deda21b6b9118f96f4a02048afc2562bc0c68f48?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-01T09:00:49+09:00",
+      "category": "news"
+    },
     {
       "title": "【中国での販売が約67％減の日産、新たな一手とは？】中国生産の「テラノ」や「NV200」を日本へ!? 価格競争力に勝算は(carview！)",
       "url": "https://news.yahoo.co.jp/articles/118b98e6998e3b648cd2a22b2b2358a4d0140469?source=rss",
       "source": "carview!",
       "published_at": "2027-01-01T09:00:02+09:00",
+      "category": "news"
+    },
+    {
+      "title": "マツダの新型「CX-5」の乗り味は“Zoom Zoom”なのか？ 改めてロングドライブで再確認してみた",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2167866.html",
+      "source": "Car Watch",
+      "published_at": "2027-01-01T09:00:00+09:00",
       "category": "news"
     },
     {
@@ -16,7 +93,7 @@
       "category": "news"
     },
     {
-      "title": "新型CX-3が復活！　CX-5は待望のストロングHVに！　6速MTのマツダ3も登場へ！　2027年の注目マツダSCOOP情報(ベストカーWeb)",
+      "title": "新型CX-3が復活！　CX-5は待望のストロングHVに！　6速MTのマツダ3も登場へ！　2027年の注目【マツダSCOOP情報】(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/a72e2bbc45d85eadd71f49cc451280fcae5b57bf?source=rss",
       "source": "ベストカーWeb",
       "published_at": "2027-01-01T07:05:49+09:00",
@@ -8994,160 +9071,6 @@
       "url": "https://news.yahoo.co.jp/articles/f6926894964e68c82893c9abc391d07869ad1648?source=rss",
       "source": "carview!",
       "published_at": "2026-12-02T17:00:22+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ヤマハ、「XSR900」「XSR900GP」2027年モデルにETC2.0車載器を標準装備し、新カラーリングを設定",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161238.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T16:41:16+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「カプチーノ」が27年に復活？ “ウワサの出所”とは…それでも識者が「登場しない」と断言する理由(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/1eeace475cf8d34cf7efa0904a3fa94bf984f809?source=rss",
-      "source": "carview!",
-      "published_at": "2026-12-02T16:00:02+09:00",
-      "category": "news"
-    },
-    {
-      "title": "TDK、2027年「Austin E-Prix」のタイトルパートナーに就任 フォーミュラEとのパートナーシップも更新",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161239.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T15:50:03+09:00",
-      "category": "news"
-    },
-    {
-      "title": "前後カメラの実力が違う！ コムテック新型ドラレコZDR-751Dは4K対応(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/1d24f6e434885b443552eaf4959e1f9f5d22240b?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T15:01:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ボルボ・トラック、最高出力780PSのフラグシップモデル「FH16」先行披露 国内のインフラ更新需要に対応、2027年3月販売開始へ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2160919.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T15:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ジェームス、創業30周年を記念して漫画「カイジ」グッズが当たる実店舗＆SNSコラボキャンペーン「圧倒的還元祭」開催",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161194.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T14:16:29+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産、自動運転モビリティサービスの実証実験を2027年2月に東京都多摩市で実施 試乗モニター400名程度の募集も開始",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161192.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T13:52:16+09:00",
-      "category": "news"
-    },
-    {
-      "title": "Kia、2027年モデルの「PV5」にペットモードやOTAに対応するコネクテッドサービス「Kia Connect」を全車標準装備",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161157.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T12:42:55+09:00",
-      "category": "news"
-    },
-    {
-      "title": "エフシーエル、独自シェード構造の次世代LEDウィンカーを開発 実測1700lmの濃いアンバー色で存在感も向上",
-      "url": "https://car.watch.impress.co.jp/docs/news/2160568.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T12:31:46+09:00",
-      "category": "news"
-    },
-    {
-      "title": "「アルファード／ヴェルファイア」の納期が大幅短縮！「これまでが異常」「歓迎すべき」の声…なぜここまで注目されるのか？【話題の記事】(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/96a248f1a7b86b928a8e42fd13de90d93b98123f?source=rss",
-      "source": "carview!",
-      "published_at": "2026-12-02T12:30:14+09:00",
-      "category": "news"
-    },
-    {
-      "title": "出光興産、米国HIF製合成ガソリン「e-fuel」の実証試験をカートレース「A1市街地グランプリGOTSU2026」から開始",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161133.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T12:25:16+09:00",
-      "category": "news"
-    },
-    {
-      "title": "累計9.6兆円が投じられた「ガソリン補助金」の正体。巨額の税金は何に使われ、何が残ったのか？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/839740e82cb7681ac62336e9605098ae350bd75d?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T12:01:11+09:00",
-      "category": "news"
-    },
-    {
-      "title": "誕生20周年で累計730万台突破！ 今なお世界的人気の「キャシュカイ（デュアリス）」はなぜ日本から消えた？ 再導入の可能性は？(carview！)",
-      "url": "https://news.yahoo.co.jp/articles/85566238323526b1e5dd4f4126f2b8ca14e998d0?source=rss",
-      "source": "carview!",
-      "published_at": "2026-12-02T11:52:51+09:00",
-      "category": "news"
-    },
-    {
-      "title": "147万1800円から手に入る秘密基地!!　スペーシア ベースは最安GFで十分か？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/6ef5510e424f474fdd434665b014fe808754273d?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T11:46:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ルーミーを買うならX、G、G-T、カスタムG、カスタムG-Tどれが正解？　2026年最新ベストグレード選び！(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/9a17e06c21d74cef1598332c54683c0c5cbcb9bb?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T11:46:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "ターボが消えて49psだけに!!　それでもワゴンRは日常の足として十分なのか？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/a726ce64b1cb0b95d344be6db0f9379fd940c622?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T11:31:11+09:00",
-      "category": "news"
-    },
-    {
-      "title": "現行型なのに100万円前後で狙える!?　2019年式タントが中古車の穴場かもしれない(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/27147850449230da907bcb0ea8b459abfde50919?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T11:01:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "古墳・国府・古街道……そしてバス路線へつながる「さきたま古墳群」への道の記憶(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/f4dd80324134e86cf87a4cff0012a16064540815?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T11:01:10+09:00",
-      "category": "news"
-    },
-    {
-      "title": "軽だってトヨタで買う!!　ミライースの兄弟車ピクシス エポックをあえてトヨタ販売店で選ぶメリットとは？(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/a26945e6fac17ddacab89b951d49162b5a7b4f7e?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T10:06:09+09:00",
-      "category": "news"
-    },
-    {
-      "title": "いすゞのトラックが初めて評価対象に！　ユーロNCAP曰く「集配送用トラックの半分は都市部で安全ではない」!?(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/056df72eb45590af28802e3ecf4d9404eacfc694?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-02T10:01:08+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産自動車、「第31回からくり改善くふう展」で12年ぶりの最優秀賞を受賞",
-      "url": "http://global.nissannews.com/ja-JP/releases/261202-01-j",
-      "source": "日産自動車",
-      "published_at": "2026-12-02T10:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "キャデラック、新型「ヴィスティック」特別先行展示会 12月15日に高輪ゲートウェイコンベンションセンターで開催",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161049.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-02T09:56:19+09:00",
       "category": "news"
     }
   ]
