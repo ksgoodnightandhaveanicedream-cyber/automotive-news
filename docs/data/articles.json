@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-02T20:07:56.179816+09:00",
+  "updated_at": "2027-01-03T02:56:50.724976+09:00",
   "articles": [
+    {
+      "title": "冬のバイク通勤が変わる！ スイッチが見える新型ハンドルカバー登場(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/936b0077cdede920a2992eb816908114ce5d5c96?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-02T23:00:47+09:00",
+      "category": "news"
+    },
+    {
+      "title": "サンバイザーに干渉しにくい25.5cm！ 軽自動車にもピッタシのミラー型ドラレコはいかが？(ベストカーWeb)",
+      "url": "https://news.yahoo.co.jp/articles/2a363caec070630fbac20d0debb2f84b82dd00b0?source=rss",
+      "source": "ベストカーWeb",
+      "published_at": "2027-01-02T22:05:47+09:00",
+      "category": "news"
+    },
     {
       "title": "トヨタ新型カローラは燃費12％以上向上へ！　次世代1.5Lハイブリッドの全貌(ベストカーWeb)",
       "url": "https://news.yahoo.co.jp/articles/5b032169ff7ebb3be6d450ad09325319a8bce3d1?source=rss",
@@ -8637,55 +8651,6 @@
       "url": "https://news.yahoo.co.jp/articles/131be65d13f7ca940412e36b4895d60e84ec73f1?source=rss",
       "source": "ベストカーWeb",
       "published_at": "2026-12-04T06:01:05+09:00",
-      "category": "news"
-    },
-    {
-      "title": "スバルの整備士の技術大会「スバル世界技術コンクール2026」レポート 過去最大16か国・地域の代表選手が参加",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161730.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "日産、横浜市、神戸市、多摩市で自動運転モビリティサービスの実証実験 誰もが自由に移動できる社会の実現を目指す",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161388.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "category": "news"
-    },
-    {
-      "title": "当社委託先が提供するサービス「KARTE」への不正アクセスに関するお詫びとお知らせ",
-      "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261204a.pdf",
-      "source": "マツダ",
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "category": "press_release"
-    },
-    {
-      "title": "カーナビ見ててスマホが落ちた！ ざらざらしたダッシュボードにも付くマルチカースタンドなら安心(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/77f4d97e434ce114523fcf20e27de788c7224a83?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-03T22:31:06+09:00",
-      "category": "news"
-    },
-    {
-      "title": "2026-2027 日本カー・オブ・ザ・イヤーは日産「エルグランド」に決定 代表スピーチの中村智志氏「皆さまの生活を豊かにするようなワクワクするクルマを日本市場にどんどんと導入していく」",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161803.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-03T21:59:15+09:00",
-      "category": "news"
-    },
-    {
-      "title": "20式・24式・26式で何が違う!?　中古GRヤリスを買うならどの世代が正解か(ベストカーWeb)",
-      "url": "https://news.yahoo.co.jp/articles/38f7300b2b173048fca951d0e9f7e8e0df240e19?source=rss",
-      "source": "ベストカーWeb",
-      "published_at": "2026-12-03T21:01:06+09:00",
-      "category": "news"
-    },
-    {
-      "title": "BMW「iX3」、日本カー・オブ・ザ・イヤー史上初インポート、デザイン、テクノロジーの3冠獲得",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161790.html",
-      "source": "Car Watch",
-      "published_at": "2026-12-03T20:44:01+09:00",
       "category": "news"
     }
   ]
